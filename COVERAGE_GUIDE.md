@@ -17,7 +17,7 @@ python calculate_coverage.py 6 --save-geojson
 
 ## Files
 
-- **polygon.txt** - Contains NY State polygon coordinates (48 vertices)
+- **polygon.txt** - Contains Los Angeles polygon coordinates (48 vertices)
 - **calculate_coverage.py** - Script to calculate hexagon coverage
 - **coverage_level_X.geojson** - Output files (when using --save-geojson)
 
